@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang bắt đầu</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#e0f7fa,#f1fbff);
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  text-align:center;
+}
+
+/* MENU */
+
+header{
+  position:sticky;
+  top:0;
+  padding:10px 0;
+  background:rgba(255,255,255,0.7);
+  backdrop-filter:blur(10px);
+}
+
+nav a{
+  margin:0 12px;
+  text-decoration:none;
+  color:#00796b;
+  font-size:14px;
+  font-weight:600;
+  padding:6px 12px;
+  border-radius:20px;
+}
+
+nav a:hover{
+  background:#b2ebf2;
+}
+
+/* NỘI DUNG */
+
+.main{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+}
+
+.main h1{
+  color:#00796b;
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.main p{
+  color:#555;
+  font-size:18px;
+}
+
+/* KHUNG ẢNH */
+
+.photo-frame{
+  margin-top:25px;
+  width:300px;
+  height:300px;
+  border-radius:20px;
+
+  overflow:hidden;
+
+  box-shadow:0 15px 40px rgba(0,0,0,0.25);
+  transition:0.3s;
+}
+
+.photo-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.photo-frame:hover{
+  transform:scale(1.05);
+}
+/* NÚT QUAY LẠI */
+
+.back-btn{
+  margin-top:25px;
+
+  display:inline-block;
+
+  padding:10px 20px;
+
+  background:#00796b;
+
+  color:white;
+
+  text-decoration:none;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  border-radius:25px;
+
+  transition:0.3s;
+}
+
+.back-btn:hover{
+  background:#004d40;
+
+  transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+  margin-top:50px;
+  padding:15px;
+  background:#b2ebf2;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioithieu.html">Giới thiệu</a>
+    <a href="muctieu.html">Mục Tiêu</a>
+    <a href="lienhe.html">Liên hệ</a>
+  </nav>
+</header>
+
+<div class="main">
+
+  <h1>Chào mừng bạn đến trang mới 🎉</h1>
+
+  <p>Đây là trang được mở khi nhấn nút Bắt đầu.</p>
+
+  <div class="photo-frame">
+    <img src="ảnh chào.gif" alt="Hình ảnh của tôi">
+  </div>
+<a href="index.html" class="back-btn">
+  ⬅ Quay lại Trang chủ
+</a>
+</div>
+
+<footer>
+    © 12C10- LE KHANH LAM
+</footer>
+
+</body>
+</html>
